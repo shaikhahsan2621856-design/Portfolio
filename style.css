@@ -1,0 +1,319 @@
+button{
+       cursor: pointer;
+       /* background-color: var(--button-color--background-color); */
+}
+#BUTTONS_THEME:hover{
+    background-color: var(--hover-button--background-colr);
+}
+#BUTTONS_THEME{
+     background-color: var(--button-color--background-color);
+}
+ #BUTTONS_BORDER:hover{
+    /* border:#606c38; */
+    border-color: #606c38 ;
+ }
+ #BUTTONS_BORDER{
+    font-size: 20PX;
+     border: 3PX solid rgb(112, 184, 112);
+
+ }
+
+:root{
+    --primary-color--background-color: #f9f9f7;
+    --button-color--background-color:darkgreen;
+    --hover-button--background-colr:#617031;
+    --secondary-color--background-color:#e9edc9;
+}
+body{
+        
+}
+/*  */
+*{
+    scroll-behavior: smooth;
+        margin: 0%;
+    padding: 0%;
+}
+/* STYLES OF NAV BAR */
+div{
+    /* border:2px solid black; */
+
+}
+/* main div */
+.maindiv{
+ height: 200px;
+ /* width: 1490px; */
+margin: auto;
+/* border: 4px solid black; */
+/* background-color: #f1faee; */
+/* background-color: #a8dadc; */
+background-color: #f6f7f3;
+border: 2px solid #ebf2dd;
+/* margin: 0%;
+    padding: 0%;  */
+}
+/* s logo img  */
+.nameandimg{
+    display: inline-block;
+    font-size: 30px;
+    margin-top: 40px;
+    margin-bottom: 40px;
+    margin-left: 7px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+
+    
+     /* padding-bottom: 0px;  */
+}
+/* list links */
+.haescdiv{
+    display: inline-block;
+   margin-right: 90px;
+   float: inline-end;
+   margin-top: 40px;
+   margin-bottom: 40px;
+   font-size: 30px;
+   /* padding-right: 20PX; */
+padding: 20px 80px;
+    
+}
+/*  */
+a{
+    color: darkgreen;
+    text-decoration: none;
+}
+/* unordered list */
+ul{
+    list-style: none;
+    display: inline-block;
+    word-spacing: 20px;
+}
+/* ul child li > mean beta */
+ul>li{
+    display: inline-block;
+    font-size: 20px
+}
+/* button styling */
+.NAV_BUTTON_1{
+    font-size: 24px;
+    /* border-radius: 20px 20px; */
+    background-color: darkgreen;
+    color: white;
+    border: 3px solid black;
+border-radius: 10px 10px;
+padding: 10px 10px;
+ 
+}
+
+.li:hover{
+    /* color: white; */
+    background-color: rgb(0, 11, 0);
+}
+
+button:hover{
+ /* background-color: var(--hover-button--background-colr); */
+    /* background-color: var(--hover-button--background-colr); */
+}
+/* NAV BAR COMPLETED */
+/* BODY STYLES STARTED */
+/* THIS FIRST DIV OF BODY */
+.BODY_DIV_1{
+height: 700px;
+   /* background-color: #a8dadc;  */
+   /* border: 2PX solid #a8dadc; */
+   /* width: 1490px; */
+   background-color: #f7fcd5;
+   
+margin: auto;
+padding-top: 100px;
+
+}
+.SUB_DIV_1{
+ border-radius: 20PX 20PX;
+    height: 500px;
+    width: 1200px;
+    /* height: 600PX; */
+    box-shadow: 20PX 20PX 20PX 20PX;
+    margin-top: 90PX;
+    margin-right: 20PX;
+    margin-left: 20PX;
+    /* background-color: #; */
+    background-color: var(--primary-color--background-color);
+    margin: auto;
+}
+/* FIRST DIV OF BODY MAIN DIV  */
+.BODY_DIV_CHILD1{
+   margin-top: 90px;
+   margin-left: 60px;
+   height: 300px;
+   width: 500px;
+   padding-top: 20px;
+ padding-left: 20px;
+ /* margin-right: 90px; */
+
+
+}
+
+
+/* child 1 para body div child 1 */
+.child_1para{
+    /* margin-top: 60px; */
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 30px;
+    padding-left: 7px;
+
+   
+  
+
+}
+/* child 2 para body div child 2 */
+.child_2para{
+font-size: 20px;
+padding-left: 7px;
+text-indent: 100px;
+}
+/* THIS IS THE BUTTON OF BODY */
+.BUtton1_BODY_DIV_CHILD{
+font-size: 25PX;
+margin-left: 20PX;
+background-color: darkgreen;
+color: white;
+border-radius: 10px 10px;
+   margin-top: 20px;
+   padding: 10px 10px;
+}
+/* HOVER OF BUTTON IN BODY */
+.BUtton1_BODY_DIV_CHILD:hover{
+        background-color: var(--hover-button--background-colr);
+}
+/* SECOND DIV OF BODY MAIN DIV  */
+.BODY_DIV_CHILD2{
+  float: right;
+  margin-top: 60px;
+  margin-right: 90px;
+  /* margin-bottom: 60px; */
+    box-shadow: 0px 0px 7px 6px rgba(166,165,241,0.75);
+
+}
+
+/* home complete  */
+/* about started */
+.BODY_DIV_2{
+    margin: auto;
+    /* border: 2px solid #e9edc9; */
+    background-color: #e9edc9;
+    height: 600px;
+    /* width: 1490px; */
+    margin: auto;
+    padding-top: 1px;
+    padding-bottom: 100px;
+}
+/* sub div of about */
+.SUB_BODY_DIV_2{
+    height: 500px;
+    height: 500px;
+    width: 1200px;
+    /* margin-left: 50px;
+    margin-right: 50px;
+    margin-top: 50px; */
+     border-radius: 20px 20px;   
+    box-shadow: -6px 3px 18px 7px;
+    background-color: #ccd5ae;
+    margin: 40px auto;
+}
+/* choild of about body div 2 */
+.BODY_DIV_CHILD2_1{
+
+margin-left: 50px;
+margin-top: 50px;
+}
+/* image 3 */
+.img_3{
+    box-shadow: 0px 0px 7px 6px rgba(166,165,241,0.75);
+    
+    
+}
+/* text */
+.BODY_DIV_CHILD2_2{
+    margin-left: 90PX;
+    float: inline-end;
+     margin-right: 100px;
+     padding-left: 40PX;
+     /* padding-right: 10px; */
+     margin-top: 50px;
+     height: 400px;
+width: 500PX;  
+ 
+     
+}
+/* about ka pehla div main div ka dosra div ka pehla para */
+.BODY_DIV_CHILD2_2_para1{
+font-size: 20px;
+
+}
+/* about ka pehla div main div ka dosra div ka dosra para  */
+.BODY_DIV_CHILD2_2_para2{
+font-size: 20px;
+}
+/* ABOUT END  */
+/* PORTFOLIO STARTS */
+/* PORTFOLIO MAIN DIV */
+.BODY_DIV_3{
+margin: auto;
+/* height: 200px; */
+background-color: var(--secondary-color--background-color);
+}
+/* PORTFOLIO MAIN DIV */
+.SUB_BODY_DIV_3{
+    height: 1000px;
+    margin: 50px 50px;
+ border-radius: 10px 10px;
+ box-shadow: 10px 10px 20px 20px;
+    background-color: var(--primary-color--background-color);
+}
+/* HEADING + PARA DIV */
+.HEADING_PARA{
+text-align: center;
+margin: 10px 480px;
+}
+/* heading styling */
+.HEADING1_BODY_DIV_3{
+
+}
+/* para of heading para */
+.PAR1_BODY_DIV_3{
+font-size: 20px;
+color: darkgrey;
+}
+/* this is that one div in which all cards are wrap in it */
+.main_div_conatct{
+height: 1000px;
+margin: 0 auto;
+}
+/* sub div of contact */
+.sub_div_of_contact{
+margin-top: 50PX;
+margin-right: 30PX;
+margin-bottom: 50PX;
+margin-left: 30PX;
+/* margin: 50PX 800PX; */
+}
+/* contact form of div */
+.contact_div{
+    float: inline-end;
+    margin-top: 40px;
+    margin-right: 40px;
+    height: 550px;
+    width: 700px;
+    padding:20PX 50PX;
+    background-color: var(--primary-color--background-color);
+}
+tr{
+    height: 70px;
+    font-size: x-large;
+}
+input{
+    font-size: 20px;
+}
+input:focus{
+    background-color: #e9edc9;
+    color: #000000;
+}
